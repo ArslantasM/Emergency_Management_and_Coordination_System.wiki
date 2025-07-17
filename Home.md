@@ -87,7 +87,7 @@ The Emergency Management and Coordination System is a comprehensive, open-source
 ## # Main Dashboard
 The main dashboard is designed for real-time viewing of critical system-wide data.
 
-![ Main Dashboard]( assets/screenshots/dashboard-overview.png)
+![](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/dashboard-overview.png)
 
 **Features:**
 - Real-time disaster data (earthquake, fire, tsunami)
@@ -102,7 +102,7 @@ The main dashboard is designed for real-time viewing of critical system-wide dat
 ## # Map Module
 Interactive map system visualizing global disaster data.
 
-![ Map Module]( assets/screenshots/map-module.png)
+![ Map Module](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/map-module.png)
 
 **Features:**
 - Mapbox GL JS and Leaflet integration
@@ -117,7 +117,7 @@ Interactive map system visualizing global disaster data.
 ## # Regional Management
 Module where the hierarchical geographical structure is managed and emergency levels are determined.
 
-![ Region Management]( assets/screenshots/regions-management.png)
+![ Region Management](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/regions-management.png)
 
 **Features:**
 - Country, city, district hierarchy
@@ -132,7 +132,7 @@ Module where the hierarchical geographical structure is managed and emergency le
 ## # Personnel Management
 The system in which the corporate personnel structure is organized and job assignments are made.
 
-![ Personnel Management]( assets/screenshots/personnel-management.png)
+![ Personnel Management](https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/personnel-management.png))
 
 **Features:**
 - Role-based personnel records
@@ -147,7 +147,7 @@ The system in which the corporate personnel structure is organized and job assig
 ### Warehouse Management
 Comprehensive inventory system that coordinates the storage and distribution of disaster supplies.
 
-![ Warehouse Management]( assets/screenshots/warehouse-management.png)
+![ Warehouse Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/warehouse-management.png)
 
 **Features:**
 - Multi-warehouse management
@@ -163,7 +163,7 @@ Comprehensive inventory system that coordinates the storage and distribution of 
 ## # Equipment Management
 Module where the tracking, maintenance and distribution of emergency equipment is managed.
 
-![ Equipment Management]( assets/screenshots/equipment-management.png)
+![ Equipment Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/equipment-management.png)
 
 **Features:**
 - Equipment categories and subcategories
@@ -178,7 +178,7 @@ Module where the tracking, maintenance and distribution of emergency equipment i
 ## # Inventory Management
 A system that tracks general material and resource inventory in detail.
 
-![ Inventory Management]( assets/screenshots/inventory-management.png)
+![ Inventory Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/inventory-management.png)
 
 **Features:**
 - Category-based inventory classification
@@ -193,7 +193,7 @@ A system that tracks general material and resource inventory in detail.
 ## # Container /Tent City Management
 A comprehensive system for coordinating the establishment and management of temporary shelters.
 
-![ Container City Management]( assets/screenshots/container-camps.png)
+![ Container City Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/container-camps.png)
 
 **Features:**
 - Urban establishment and planning
@@ -209,7 +209,7 @@ A comprehensive system for coordinating the establishment and management of temp
 ## # Task Management
 Mission coordination system for planning and monitoring emergency operations.
 
-![ Task Management]( assets/screenshots/task-management.png)
+![ Task Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/task-management.png)
 
 **Features:**
 - Creating and assigning tasks
@@ -225,7 +225,7 @@ Mission coordination system for planning and monitoring emergency operations.
 ## # Notification Center
 A central notification system where important system-wide events and alerts are managed.
 
-![ Notification Center]( assets/screenshots/notifications.png)
+![ Notification Center]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/notifications.png)
 
 **Features:**
 - Real-time notifications
@@ -240,7 +240,7 @@ A central notification system where important system-wide events and alerts are 
 ## # Volunteer Management
 The system by which volunteer coordination and training programs are managed.
 
-![ Volunteer Management]( assets/screenshots/volunteers-management.png)
+![ Volunteer Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/volunteers-management.png)
 
 **Features:**
 - Volunteer registration and profile management
@@ -256,7 +256,7 @@ The system by which volunteer coordination and training programs are managed.
 ## # Reporting System
 Comprehensive reporting module where system data is analyzed and reported.
 
-![ Reporting System]( assets/screenshots/reports-module.png)
+![ Reporting System]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/reports-module.png)
 
 **Features:**
 - Customizable report templates
@@ -272,7 +272,7 @@ Comprehensive reporting module where system data is analyzed and reported.
 ## # Planning Module
 Strategic planning system in which pre-disaster preparedness and response plans are created.
 
-![ Planning Module]( assets/screenshots/planning-module.png)
+![ Planning Module]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/planning-module.png)
 
 **Features:**
 - Scenario-based planning
@@ -288,7 +288,7 @@ Strategic planning system in which pre-disaster preparedness and response plans 
 ## # Log Management
 Log tracking system where system operations are recorded and audited.
 
-![ Log Management]( assets/screenshots/logging-module.png)
+![ Log Management]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/logging-module.png)
 
 **Features:**
 - Detailed system logs
@@ -304,7 +304,7 @@ Log tracking system where system operations are recorded and audited.
 ## # System Settings
 Settings module where system configuration and user preferences are managed.
 
-![ System Settings]( assets/screenshots/settings-module.png)
+![ System Settings]( https://github.com/ArslantasM/Emergency_Management_and_Coordination_System/blob/main/assets/screenshots/settings-module.png)
 
 **Features:**
 - User profile settings
